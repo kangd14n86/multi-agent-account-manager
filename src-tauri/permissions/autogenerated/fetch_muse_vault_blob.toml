@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-fetch-muse-vault-blob"
+description = "Enables the fetch_muse_vault_blob command without any pre-configured scope."
+commands.allow = ["fetch_muse_vault_blob"]
+
+[[permission]]
+identifier = "deny-fetch-muse-vault-blob"
+description = "Denies the fetch_muse_vault_blob command without any pre-configured scope."
+commands.deny = ["fetch_muse_vault_blob"]

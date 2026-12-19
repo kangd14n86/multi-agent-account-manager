@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-resolve-mcp-tool-approval"
+description = "Enables the resolve_mcp_tool_approval command without any pre-configured scope."
+commands.allow = ["resolve_mcp_tool_approval"]
+
+[[permission]]
+identifier = "deny-resolve-mcp-tool-approval"
+description = "Denies the resolve_mcp_tool_approval command without any pre-configured scope."
+commands.deny = ["resolve_mcp_tool_approval"]
